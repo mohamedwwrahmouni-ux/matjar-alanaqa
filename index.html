@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر الأناقة | ملابس رجالية ونسائية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>متجر الأناقة</h1>
+        <button class="cart-btn" onclick="toggleCart()">
+            السلة (<span id="cart-count">0</span>)
+        </button>
+    </header>
+
+    <div class="filters">
+        <button class="active" onclick="filterProducts('all', this)">الكل</button>
+        <button onclick="filterProducts('men', this)">رجالي</button>
+        <button onclick="filterProducts('women', this)">نسائي</button>
+    </div>
+<input type="search" id="searchInput" placeholder="ابحث عن منتج...">
+
+    <main id="products-container" class="products-grid"></main>
+
+    <div id="cart-modal" class="cart-modal hidden">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h2>سلة المشتريات</h2>
+                <button onclick="toggleCart()" class="close-btn">✕</button>
+            </div>
+            <div id="cart-items"></div>
+            <div class="cart-footer">
+                <h3>المجموع: <span id="cart-total">0</span> درهم</h3>
+              <input type="text" id="customer-name" placeholder="الاسم الكامل">
+<input type="text" id="customer-city" placeholder="المدينة">
+<input type="text" id="customer-address" placeholder="العنوان">
+<input type="tel" id="customer-phone" placeholder="رقم الهاتف">
+
+                <button class="checkout-btn" onclick="checkoutWhatsApp()">إتمام الطلب عبر واتساب</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
